@@ -10,6 +10,12 @@ No change may be undocumented.
 
 ---
 
+## Plain-language summary update — 2027-01-01
+### Status
+Supporting documentation update. Declaration version unchanged: v1.2.6.
+### Summary
+Updated `DeclarationSimple.md` to summarize v1.2.6. The declaration version is unchanged.
+
 ## Documentation corrections and version archiving — 2027-01-01
 ### Status
 Correction to the change record and organization of historical files. Declaration version unchanged: v1.2.6.
