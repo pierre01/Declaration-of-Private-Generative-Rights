@@ -9,6 +9,16 @@ No version may be altered retroactively.
 No change may be undocumented.
 
 ---
+
+## Documentation corrections and version archiving — 2027-01-01
+### Status
+Correction to the change record and organization of historical files. Declaration version unchanged: v1.2.6.
+### Summary
+- **Correction to 1.2.5:** The section "Proposals for Accountability and Reform" proposes two legal models for generative AI companies, Publisher-Controller and Symbiotic Co-Creator, and a narrow amendment to **Section 230** of the Communications Decency Act. It does not propose a reform of the DMCA safe harbor provisions. See the original entry below, which is retained for transparency.
+- **Previously unrecorded change to Article XI:** On 2026-05-06, commit [c68c5f8](https://github.com/pierre01/Declaration-of-Private-Generative-Rights/commit/c68c5f8) established the expanded Article XI. It added provisions on exportable records of the creative process, distinctions between automated generation and human-directed works, restrictions on platforms claiming ownership or creating barriers to copyright, provenance metadata, and future legal or moral agency of AI systems.
+- **Historical files:** `DECLARATION_15.md`, the text immediately before the 2026-08-22 revision, was moved unchanged to `versions/DECLARATION_2026-08-22_before-v1.2.6.md`. `DECLARATION_16.md`, an identical copy of the current v1.2.6 text added on 2026-11-21, was removed. Neither filename denoted a separate official version. See [versions/README.md](./versions/README.md).
+- **Version history:** Published versions are preserved with Git tags and releases. Existing adopters remain bound to the version they adopted.
+
 ## Governance and licensing clarification — 2027-01-01
 ### Status
 Supporting documentation update. Declaration version unchanged.
@@ -26,6 +36,8 @@ Refined language in Article II (private depictions and obscenity standards) and 
 Added Section Proposals for Accountability and Reform
 ### Summary
 We added a new section in the declaration to address the need for accountability and reform in the context of generative AI. It offers 2 paths honest and coherent for AI corporation to act and and a proposed reform to the outdated DMCA safe harbor provisions to better address the realities of generative AI and the need for a more balanced approach to copyright liability.
+
+> **Correction (2027-01-01):** The proposals concern Section 230, not the DMCA. See the dated correction entry above. The original text is preserved here as published.
 
 ## [1.2.0] — 2026-04-26
 ### Status

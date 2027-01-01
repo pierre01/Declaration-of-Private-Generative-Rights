@@ -58,6 +58,8 @@ No version may retroactively invalidate prior adoptions.
 
 Adoption is bound to the version in effect at the time of adoption.
 
+Each published version is preserved by a Git tag named `vX.Y.Z` and a corresponding GitHub release. Published tags and archived files in `versions/` must never be moved, deleted, or altered. Corrections require a new version. `DECLARATION.md` on the default branch (`master`) remains the single authoritative source of the current declaration.
+
 ---
 
 ## 4. Change proposals
@@ -114,6 +116,9 @@ Every modification to the declaration must be recorded in `CHANGELOG.md`, includ
 
 No change may be silent.
 No change may be backdated.
+Corrections to the change record must be added as new, dated entries that identify the earlier entry being corrected.
+
+When a new version is published, update the current version and its date in `README.md` in the same change. On dpaigr.org, display that same version and date alongside the declaration published from `DECLARATION.md`.
 
 ---
 
