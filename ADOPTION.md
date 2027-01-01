@@ -1,7 +1,9 @@
 # Adoption and Alignment
 
 This document explains what it means to adopt, endorse, or align with the
-**Declaration of Private Generative Rights**.
+**Declaration of Private AI Generative Rights**.
+
+To adopt, endorse, update, or withdraw your adoption, visit the [Official Adoption Page](https://dpaigr.org/adoption). You can choose whether your adoption is publicly listed.
 
 Adoption is voluntary, transparent, and ethical.
 It is not a legal contract, certification, or enforcement mechanism.
@@ -59,6 +61,8 @@ Organizations may adopt the declaration in one of three ways:
 - **Full adoption**  
   Public alignment with all articles of the declaration.
 
+See section 7 for how voluntary adoption relates to the declaration's Proposals for Accountability and Reform.
+
 - **Partial adoption**  
   Alignment with specific articles, with any exclusions stated transparently.
 
@@ -97,7 +101,7 @@ Registry entries typically include:
 - Declaration version at time of adoption
 
 Registry inclusion is optional but encouraged.
-Visibility strengthens ethical memory.
+Visibility strengthens ethical memory. To request public listing, choose a public adoption through the [Official Adoption Page](https://dpaigr.org/adoption).
 
 ---
 
@@ -129,6 +133,8 @@ Adopters may:
 
 Such changes should be dated and publicly visible when possible.
 
+Returning adopters can update or withdraw their adoption on the [Official Adoption Page](https://dpaigr.org/adoption).
+
 No adopter is obligated to maintain alignment indefinitely.
 
 ---
@@ -144,6 +150,18 @@ Adoption does not:
 - Prevent criticism or debate
 
 The declaration exists to guide conscience, not to command behavior.
+
+### Adoption and the proposed legal reforms
+
+The declaration is a voluntary ethical standard that individuals, organizations, and academic or policy bodies may adopt now.
+
+Its separate section, [Proposals for Accountability and Reform](https://github.com/pierre01/Declaration-of-Private-Generative-Rights/blob/master/DECLARATION.md#proposals-for-accountability-and-reform), sets out recommended reforms that the declaration describes as "the minimum necessary corrections":
+
+- AI companies are asked to choose publicly between being a **Publisher-Controller**, legally responsible for the content they moderate and host, and a **Symbiotic Co-Creator**, which remains strictly neutral in private interactions and receives legal protection from liability for content users publish, subject to the conditions stated in the declaration.
+- The U.S. Congress is asked to amend Section 230 narrowly to establish the Symbiotic Co-Creator category and to link immunity to the degree of control companies exercise over generative outputs.
+- The proposals also call for independent audits and immediate, accessible redress for users.
+
+Adoption is a voluntary ethical alignment. It does not itself enact these reforms, impose legal obligations on the adopter, or grant legal protection under either model. An adopter who wishes to explain disagreement with, or reservations about, these proposals may do so in a separate statement, leaving the declaration unchanged.
 
 ---
 
@@ -162,7 +180,7 @@ Ethics gains legitimacy through openness, not enforcement.
 
 ## 9. Final note
 
-The Declaration of Private Generative Rights is a living ethical standard.
+The Declaration of Private AI Generative Rights is a living ethical standard.
 Its strength lies not in unanimity, but in clarity.
 
 To adopt it is not to agree with everyone:
@@ -171,4 +189,4 @@ and that responsibility begins where expression meets the world.
 
 ---
 
-For governance rules and versioning, see `GOVERNANCE.md`.
+For governance rules and versioning, see [GOVERNANCE.md](./GOVERNANCE.md).
