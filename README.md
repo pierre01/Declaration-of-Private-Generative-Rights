@@ -41,6 +41,7 @@ They insist on proportionality, clarity, and ethical restraint.
 ## What this repository contains
 
 - `DECLARATION.md` : The canonical text of the declaration on the default branch (`master`)  
+- `versions/` : Superseded historical versions, preserved unchanged for reference only  
 - `ADOPTION.md` : What it means to adopt or align with the declaration  
 - `GOVERNANCE.md` : How stewardship, revisions, and continuity are handled  
 - `CHANGELOG.md` : Version history and ethical evolution  
@@ -94,8 +95,11 @@ No revision may silently alter its meaning or invalidate prior adoptions.
 
 ## Status
 
-Current version: **v1.0.1**  
-Date of initial ratification: **January 1, 2026**
+Current version: **v1.2.6**  
+Date of current version: **August 22, 2026**  
+Date of initial ratification: **January 1, 2026**  
+
+See [CHANGELOG.md](./CHANGELOG.md) for version history.
 
 ---
 
