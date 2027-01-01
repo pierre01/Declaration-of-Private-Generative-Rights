@@ -40,14 +40,14 @@ They insist on proportionality, clarity, and ethical restraint.
 
 ## What this repository contains
 
-- `DECLARATION.md` : The canonical text of the declaration  
+- `DECLARATION.md` : The canonical text of the declaration on the default branch (`master`)  
 - `ADOPTION.md` : What it means to adopt or align with the declaration  
 - `GOVERNANCE.md` : How stewardship, revisions, and continuity are handled  
 - `CHANGELOG.md` : Version history and ethical evolution  
 - `LICENSE` : Terms governing distribution and integrity  
 
-The Markdown version of the declaration is the **single source of truth**.  
-All other formats (PDF, HTML) must be derived from it.
+[`DECLARATION.md` on the default branch (`master`)](https://github.com/pierre01/Declaration-of-Private-Generative-Rights/blob/master/DECLARATION.md) is the **single source of truth**.  
+All other formats (PDF, HTML) must be derived from it. dpaigr.org publishes the declaration from this file; if copies differ, `DECLARATION.md` on `master` prevails.
 
 ---
 
@@ -60,7 +60,7 @@ This declaration may be:
 - **Referenced** by researchers, policymakers, and institutions  
 
 Adoption is a public ethical alignment, not a legal contract.  
-Partial adoption and explicit divergence are both valid and encouraged when stated transparently.
+Partial adoption is valid and encouraged when stated transparently. Adopters may explain exclusions or disagreements in their own separate statements. The declaration itself must remain unchanged.
 
 No adopter is expected to be perfect.  
 Good faith, visibility, and ethical intent are sufficient.
