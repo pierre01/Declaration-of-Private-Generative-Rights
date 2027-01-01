@@ -25,7 +25,7 @@ It grants only the responsibility to protect meaning.
 ## 2. Scope of governance
 
 Governance applies only to:
-- The canonical text (`DECLARATION.md`)
+- The canonical text ([`DECLARATION.md` on the default branch (`master`)](https://github.com/pierre01/Declaration-of-Private-Generative-Rights/blob/master/DECLARATION.md)), from which dpaigr.org publishes the declaration
 - Official versioning
 - Public change records
 - Adoption language consistency
@@ -34,7 +34,7 @@ Governance does **not** apply to:
 - How others interpret the declaration
 - Whether organizations adopt or reject it
 - Legal enforcement or compliance
-- Private derivative frameworks (when clearly labeled)
+- Private, unpublished derivative frameworks
 
 ---
 
@@ -117,17 +117,21 @@ No change may be backdated.
 
 ---
 
-## 8. Divergent versions
+## 8. Integrity of the declaration
 
-Derivative or modified versions of the declaration are permitted.
+The declaration is licensed under CC BY-ND 4.0. The single authoritative text is [`DECLARATION.md` on the default branch (`master`)](https://github.com/pierre01/Declaration-of-Private-Generative-Rights/blob/master/DECLARATION.md). Anyone using the declaration should obtain it from there. dpaigr.org publishes the declaration from this file.
 
-However:
-- They must be clearly labeled as **divergent**
-- They may not use the original title without qualification
-- They may not imply endorsement or stewardship authority
+- Anyone may share unchanged copies of the declaration with appropriate attribution.
+- Modified, adapted, or divergent versions may not be published or distributed without the copyright holder's prior written permission, even if they are clearly labeled as modified or use a different title.
+- Adopters and commentators may publish their own separate statements, implementation notes, and commentary that link to the official text. These must not be presented as modified versions of the declaration or imply endorsement or stewardship authority.
+- Only official revisions made by the stewards under this governance process may change the authoritative declaration.
 
-Divergence is ethical.
+Divergence of opinion is welcome and can be expressed in separate statements.
 Silent mutation is not.
+
+### Translations
+
+CC BY-ND 4.0 does not permit publishing translations without the copyright holder's permission. Anyone wishing to translate the declaration should request approval from Pierre Huguet before publishing. Only translations approved by Pierre Huguet will be official; they will be listed on dpaigr.org with the language and the declaration version translated. If a translation and the authoritative text differ, the authoritative `DECLARATION.md` on the default branch (`master`) of this GitHub repository prevails.
 
 ---
 

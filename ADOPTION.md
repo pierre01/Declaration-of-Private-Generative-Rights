@@ -66,7 +66,7 @@ Organizations may adopt the declaration in one of three ways:
   Recognition of the declaration as an internal reference or framework under review.
 
 Partial adoption is valid.
-Explicit divergence is ethical.
+Explaining exclusions or disagreements in a separate statement is ethical.
 Silence is not.
 
 ---
@@ -101,17 +101,21 @@ Visibility strengthens ethical memory.
 
 ---
 
-## 5. Partial adoption and divergence
+## 5. Adoption by reference and partial adoption
 
-Adopters are encouraged to state divergence clearly and respectfully.
+Adopters may use any of the following routes without modifying the declaration:
+
+- **Adoption by reference:** Publish a statement that the adopter adopts the declaration, identifying the version and linking to https://github.com/pierre01/Declaration-of-Private-Generative-Rights/blob/master/DECLARATION.md.
+- **Adoption of specific articles:** List the articles adopted and, for transparency, those excluded or under review. The adopter must still link to the unmodified official text.
+- **Separate implementation notes and commentary:** Publish the adopter's own explanations, policies, implementation plans, or critiques, provided they are separate from the declaration and link to the official text.
 
 Examples:
 
-- Articles IV and VII are under internal legal review
-- We align with the declaration as a guiding standard, not as policy
+- We adopt the Declaration of Private AI Generative Rights, version [version], published at https://github.com/pierre01/Declaration-of-Private-Generative-Rights/blob/master/DECLARATION.md.
+- We adopt Articles I, II, III, and V; Articles IV and VII are under internal legal review.
+- We align with the declaration as a guiding standard, not as policy. Our separate implementation notes explain how we apply it.
 
-Divergence does not weaken the declaration.
-It strengthens its honesty.
+None of these routes permits publishing a modified version of the declaration.
 
 ---
 

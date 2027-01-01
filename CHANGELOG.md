@@ -9,6 +9,12 @@ No version may be altered retroactively.
 No change may be undocumented.
 
 ---
+## Governance and licensing clarification — 2027-01-01
+### Status
+Supporting documentation update. Declaration version unchanged.
+### Summary
+Clarified that the declaration remains under strict CC BY-ND 4.0. Modified, adapted, translated, or divergent versions may not be published or distributed without the copyright holder's prior written permission, even if labeled as unofficial. `DECLARATION.md` on the default branch (`master`) is the single authoritative source; dpaigr.org publishes the declaration from that file. Adopters may still adopt by reference, adopt specific articles, and publish separate implementation notes or commentary that link to the official text. Translations require approval from Pierre Huguet and will be listed officially.
+
 ## [1.2.6] — 2026-08-22
 ### Status
 Clarification of illustrative examples to reduce risk of misinterpretation
