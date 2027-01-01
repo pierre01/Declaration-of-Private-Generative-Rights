@@ -10,6 +10,12 @@ No change may be undocumented.
 
 ---
 
+## Adoption guidance and naming clarification — 2027-01-01
+### Status
+Supporting documentation update. Declaration version unchanged: v1.2.6.
+### Summary
+Clarified in `README.md` and `ADOPTION.md` that the declaration may be adopted now as a voluntary ethical standard, while the Proposals for Accountability and Reform remain recommendations to AI companies and lawmakers. Updated remaining supporting-document references to the current name "Declaration of Private AI Generative Rights" and linked adopters to the official adoption page. The declaration version is unchanged.
+
 ## Plain-language summary update — 2027-01-01
 ### Status
 Supporting documentation update. Declaration version unchanged: v1.2.6.

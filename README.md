@@ -2,7 +2,7 @@
 
 A charter for freedom of thought, private creation, and ethical generative systems.
 
-[Official Adoption Page](https://dpaigr.org/)
+[Official Adoption Page](https://dpaigr.org/adoption)
 
 [See the Declaration Text](./DECLARATION.md)
 
@@ -10,7 +10,7 @@ A charter for freedom of thought, private creation, and ethical generative syste
 
 ## What this is
 
-The Declaration of Private Generative Rights **defines ethical boundaries for generative AI** in domains where law has not yet caught up.
+The Declaration of Private AI Generative Rights **defines ethical boundaries for generative AI** in domains where law has not yet caught up.
 
 It affirms a simple but critical distinction:
 
@@ -74,10 +74,12 @@ This repository is **not**:
 
 - A software project  
 - A political campaign  
-- A demand for legal enforcement  
+- A legal enforcement mechanism for its adopters  
 - A rejection of AI safety or harm prevention  
 
-It is a normative ethical standard, offered openly and voluntarily.
+It is a normative ethical standard, offered openly and voluntarily. Anyone may adopt it now, fully or partially, without waiting for changes in the law.
+
+The declaration also contains [Proposals for Accountability and Reform](https://github.com/pierre01/Declaration-of-Private-Generative-Rights/blob/master/DECLARATION.md#proposals-for-accountability-and-reform), which it describes as "the minimum necessary corrections." These are recommendations for legal and institutional reform. They ask AI companies to choose publicly between two accountability models, **Publisher-Controller** and **Symbiotic Co-Creator**, and ask the U.S. Congress to enact a narrow amendment to Section 230. They also call for independent audits and accessible redress for users. Adopting the declaration does not give these proposals the force of law, create a legal contract, or confer legal immunity.
 
 ---
 
